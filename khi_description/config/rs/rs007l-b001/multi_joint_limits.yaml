@@ -1,0 +1,30 @@
+joint_limits:
+  # ==== A1 ====
+  a1_joint1: {has_position_limits: true, min_position: -3.14159265359, max_position: 3.14159265359, has_velocity_limits: true, max_velocity: 6.4577, has_acceleration_limits: true, max_acceleration: 5.65050345333}
+  a1_joint2: {has_position_limits: true, min_position: -2.35619449019, max_position: 2.35619449019, has_velocity_limits: true, max_velocity: 5.4105, has_acceleration_limits: true, max_acceleration: 1.80350689372}
+  a1_joint3: {has_position_limits: true, min_position: -2.74016692563, max_position: 2.74016692563, has_velocity_limits: true, max_velocity: 7.1558, has_acceleration_limits: true, max_acceleration: 3.57792496658}
+  a1_joint4: {has_position_limits: true, min_position: -3.49065850399, max_position: 3.49065850399, has_velocity_limits: true, max_velocity: 9.5992, has_acceleration_limits: true, max_acceleration: 23.99827721492}
+  a1_joint5: {has_position_limits: true, min_position: -2.18166156499, max_position: 2.18166156499, has_velocity_limits: true, max_velocity: 9.5992, has_acceleration_limits: true, max_acceleration: 23.99827721492}
+  a1_joint6: {has_position_limits: true, min_position: -6.28318530718, max_position: 6.28318530718, has_velocity_limits: true, max_velocity: 17.4532, has_acceleration_limits: true, max_acceleration: 13.08996938995}
+  a1_panda_finger_joint1: {has_position_limits: true, min_position: 0.0, max_position: 0.04, has_velocity_limits: true, max_velocity: 0.1, has_acceleration_limits: true, max_acceleration: 0.1}
+  a1_panda_finger_joint2: {has_position_limits: true, min_position: 0.0, max_position: 0.04, has_velocity_limits: true, max_velocity: 0.1, has_acceleration_limits: true, max_acceleration: 0.1}
+
+  # ==== A2 ====
+  a2_joint1: {has_position_limits: true, min_position: -3.14159265359, max_position: 3.14159265359, has_velocity_limits: true, max_velocity: 6.4577, has_acceleration_limits: true, max_acceleration: 5.65050345333}
+  a2_joint2: {has_position_limits: true, min_position: -2.35619449019, max_position: 2.35619449019, has_velocity_limits: true, max_velocity: 5.4105, has_acceleration_limits: true, max_acceleration: 1.80350689372}
+  a2_joint3: {has_position_limits: true, min_position: -2.74016692563, max_position: 2.74016692563, has_velocity_limits: true, max_velocity: 7.1558, has_acceleration_limits: true, max_acceleration: 3.57792496658}
+  a2_joint4: {has_position_limits: true, min_position: -3.49065850399, max_position: 3.49065850399, has_velocity_limits: true, max_velocity: 9.5992, has_acceleration_limits: true, max_acceleration: 23.99827721492}
+  a2_joint5: {has_position_limits: true, min_position: -2.18166156499, max_position: 2.18166156499, has_velocity_limits: true, max_velocity: 9.5992, has_acceleration_limits: true, max_acceleration: 23.99827721492}
+  a2_joint6: {has_position_limits: true, min_position: -6.28318530718, max_position: 6.28318530718, has_velocity_limits: true, max_velocity: 17.4532, has_acceleration_limits: true, max_acceleration: 13.08996938995}
+  a2_panda_finger_joint1: {has_position_limits: true, min_position: 0.0, max_position: 0.04, has_velocity_limits: true, max_velocity: 0.1, has_acceleration_limits: true, max_acceleration: 0.1}
+  a2_panda_finger_joint2: {has_position_limits: true, min_position: 0.0, max_position: 0.04, has_velocity_limits: true, max_velocity: 0.1, has_acceleration_limits: true, max_acceleration: 0.1}
+
+  # ==== A3 ====
+  a3_joint1: {has_position_limits: true, min_position: -3.14159265359, max_position: 3.14159265359, has_velocity_limits: true, max_velocity: 6.4577, has_acceleration_limits: true, max_acceleration: 5.65050345333}
+  a3_joint2: {has_position_limits: true, min_position: -2.35619449019, max_position: 2.35619449019, has_velocity_limits: true, max_velocity: 5.4105, has_acceleration_limits: true, max_acceleration: 1.80350689372}
+  a3_joint3: {has_position_limits: true, min_position: -2.74016692563, max_position: 2.74016692563, has_velocity_limits: true, max_velocity: 7.1558, has_acceleration_limits: true, max_acceleration: 3.57792496658}
+  a3_joint4: {has_position_limits: true, min_position: -3.49065850399, max_position: 3.49065850399, has_velocity_limits: true, max_velocity: 9.5992, has_acceleration_limits: true, max_acceleration: 23.99827721492}
+  a3_joint5: {has_position_limits: true, min_position: -2.18166156499, max_position: 2.18166156499, has_velocity_limits: true, max_velocity: 9.5992, has_acceleration_limits: true, max_acceleration: 23.99827721492}
+  a3_joint6: {has_position_limits: true, min_position: -6.28318530718, max_position: 6.28318530718, has_velocity_limits: true, max_velocity: 17.4532, has_acceleration_limits: true, max_acceleration: 13.08996938995}
+  a3_panda_finger_joint1: {has_position_limits: true, min_position: 0.0, max_position: 0.04, has_velocity_limits: true, max_velocity: 0.1, has_acceleration_limits: true, max_acceleration: 0.1}
+  a3_panda_finger_joint2: {has_position_limits: true, min_position: 0.0, max_position: 0.04, has_velocity_limits: true, max_velocity: 0.1, has_acceleration_limits: true, max_acceleration: 0.1}

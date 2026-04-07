@@ -1,0 +1,157 @@
+<?xml version="1.0" ?>
+<!-- Multi-robot SRDF for 3x RS007L with Panda grippers -->
+<robot name="multi_rs007l">
+
+  <!-- A1 groups -->
+  <group name="a1_manipulator">
+    <chain base_link="a1_base_link" tip_link="a1_weld_tip"/>
+  </group>
+  <group name="a1_tool">
+    <link name="a1_panda_hand"/>
+    <link name="a1_panda_leftfinger"/>
+    <link name="a1_panda_rightfinger"/>
+    <joint name="a1_panda_finger_joint1"/>
+    <joint name="a1_panda_finger_joint2"/>
+  </group>
+  <group_state name="home" group="a1_manipulator">
+    <joint name="a1_joint1" value="0"/>
+    <joint name="a1_joint2" value="-0.0325"/>
+    <joint name="a1_joint3" value="-1.5809"/>
+    <joint name="a1_joint4" value="0"/>
+    <joint name="a1_joint5" value="-1.8860"/>
+    <joint name="a1_joint6" value="-1.5678"/>
+  </group_state>
+  <group_state name="open" group="a1_tool">
+    <joint name="a1_panda_finger_joint1" value="0.04"/>
+    <joint name="a1_panda_finger_joint2" value="0.04"/>
+  </group_state>
+  <end_effector name="a1_ee" parent_link="a1_weld_tip" group="a1_tool" parent_group="a1_manipulator"/>
+
+  <!-- A2 groups -->
+  <group name="a2_manipulator">
+    <chain base_link="a2_base_link" tip_link="a2_weld_tip"/>
+  </group>
+  <group name="a2_tool">
+    <link name="a2_panda_hand"/>
+    <link name="a2_panda_leftfinger"/>
+    <link name="a2_panda_rightfinger"/>
+    <joint name="a2_panda_finger_joint1"/>
+    <joint name="a2_panda_finger_joint2"/>
+  </group>
+  <group_state name="home" group="a2_manipulator">
+    <joint name="a2_joint1" value="0"/>
+    <joint name="a2_joint2" value="-0.0325"/>
+    <joint name="a2_joint3" value="-1.5809"/>
+    <joint name="a2_joint4" value="0"/>
+    <joint name="a2_joint5" value="-1.8860"/>
+    <joint name="a2_joint6" value="-1.5678"/>
+  </group_state>
+  <group_state name="open" group="a2_tool">
+    <joint name="a2_panda_finger_joint1" value="0.04"/>
+    <joint name="a2_panda_finger_joint2" value="0.04"/>
+  </group_state>
+  <end_effector name="a2_ee" parent_link="a2_weld_tip" group="a2_tool" parent_group="a2_manipulator"/>
+
+  <!-- A3 groups -->
+  <group name="a3_manipulator">
+    <chain base_link="a3_base_link" tip_link="a3_weld_tip"/>
+  </group>
+  <group name="a3_tool">
+    <link name="a3_panda_hand"/>
+    <link name="a3_panda_leftfinger"/>
+    <link name="a3_panda_rightfinger"/>
+    <joint name="a3_panda_finger_joint1"/>
+    <joint name="a3_panda_finger_joint2"/>
+  </group>
+  <group_state name="home" group="a3_manipulator">
+    <joint name="a3_joint1" value="-1.5700"/>
+    <joint name="a3_joint2" value="-0.1500"/>
+    <joint name="a3_joint3" value="-0.9383"/>
+    <joint name="a3_joint4" value="-0.1605"/>
+    <joint name="a3_joint5" value="-1.57"/>
+    <joint name="a3_joint6" value="-1.3879"/>
+  </group_state>
+  <group_state name="open" group="a3_tool">
+    <joint name="a3_panda_finger_joint1" value="0.04"/>
+    <joint name="a3_panda_finger_joint2" value="0.04"/>
+  </group_state>
+  <end_effector name="a3_ee" parent_link="a3_weld_tip" group="a3_tool" parent_group="a3_manipulator"/>
+
+  <!-- Combined planning groups -->
+  <group name="a1_a2">
+    <group name="a1_manipulator"/>
+    <group name="a2_manipulator"/>
+  </group>
+  <group name="a2_a3">
+    <group name="a2_manipulator"/>
+    <group name="a3_manipulator"/>
+  </group>
+  <group name="a1_a3">
+    <group name="a1_manipulator"/>
+    <group name="a3_manipulator"/>
+  </group>
+  <group name="a1_a2_a3">
+    <group name="a1_manipulator"/>
+    <group name="a2_manipulator"/>
+    <group name="a3_manipulator"/>
+  </group>
+
+  <!-- Intra-robot collision disables (inter-robot collisions remain enabled) -->
+  <disable_collisions link1="a1_base_link" link2="a1_link1" reason="Adjacent" />
+  <disable_collisions link1="a1_link1" link2="a1_link2" reason="Adjacent" />
+  <disable_collisions link1="a1_link1" link2="a1_link3" reason="Never" />
+  <disable_collisions link1="a1_link2" link2="a1_link3" reason="Adjacent" />
+  <disable_collisions link1="a1_link2" link2="a1_link4" reason="Never" />
+  <disable_collisions link1="a1_link2" link2="a1_link5" reason="Never" />
+  <disable_collisions link1="a1_link2" link2="a1_link6" reason="Never" />
+  <disable_collisions link1="a1_link3" link2="a1_link4" reason="Adjacent" />
+  <disable_collisions link1="a1_link3" link2="a1_link5" reason="Never" />
+  <disable_collisions link1="a1_link3" link2="a1_link6" reason="Never" />
+  <disable_collisions link1="a1_link4" link2="a1_link5" reason="Adjacent" />
+  <disable_collisions link1="a1_link4" link2="a1_link6" reason="Never" />
+  <disable_collisions link1="a1_link5" link2="a1_link6" reason="Adjacent" />
+  <disable_collisions link1="a1_link6" link2="a1_panda_hand" reason="Adjacent" />
+  <disable_collisions link1="a1_link5" link2="a1_panda_hand" reason="Never" />
+  <disable_collisions link1="a1_panda_hand" link2="a1_panda_leftfinger" reason="Adjacent" />
+  <disable_collisions link1="a1_panda_hand" link2="a1_panda_rightfinger" reason="Adjacent" />
+  <disable_collisions link1="a1_panda_leftfinger" link2="a1_panda_rightfinger" reason="Adjacent" />
+
+  <disable_collisions link1="a2_base_link" link2="a2_link1" reason="Adjacent" />
+  <disable_collisions link1="a2_link1" link2="a2_link2" reason="Adjacent" />
+  <disable_collisions link1="a2_link1" link2="a2_link3" reason="Never" />
+  <disable_collisions link1="a2_link2" link2="a2_link3" reason="Adjacent" />
+  <disable_collisions link1="a2_link2" link2="a2_link4" reason="Never" />
+  <disable_collisions link1="a2_link2" link2="a2_link5" reason="Never" />
+  <disable_collisions link1="a2_link2" link2="a2_link6" reason="Never" />
+  <disable_collisions link1="a2_link3" link2="a2_link4" reason="Adjacent" />
+  <disable_collisions link1="a2_link3" link2="a2_link5" reason="Never" />
+  <disable_collisions link1="a2_link3" link2="a2_link6" reason="Never" />
+  <disable_collisions link1="a2_link4" link2="a2_link5" reason="Adjacent" />
+  <disable_collisions link1="a2_link4" link2="a2_link6" reason="Never" />
+  <disable_collisions link1="a2_link5" link2="a2_link6" reason="Adjacent" />
+  <disable_collisions link1="a2_link6" link2="a2_panda_hand" reason="Adjacent" />
+  <disable_collisions link1="a2_link5" link2="a2_panda_hand" reason="Never" />
+  <disable_collisions link1="a2_panda_hand" link2="a2_panda_leftfinger" reason="Adjacent" />
+  <disable_collisions link1="a2_panda_hand" link2="a2_panda_rightfinger" reason="Adjacent" />
+  <disable_collisions link1="a2_panda_leftfinger" link2="a2_panda_rightfinger" reason="Adjacent" />
+
+  <disable_collisions link1="a3_base_link" link2="a3_link1" reason="Adjacent" />
+  <disable_collisions link1="a3_link1" link2="a3_link2" reason="Adjacent" />
+  <disable_collisions link1="a3_link1" link2="a3_link3" reason="Never" />
+  <disable_collisions link1="a3_link2" link2="a3_link3" reason="Adjacent" />
+  <disable_collisions link1="a3_link2" link2="a3_link4" reason="Never" />
+  <disable_collisions link1="a3_link2" link2="a3_link5" reason="Never" />
+  <disable_collisions link1="a3_link2" link2="a3_link6" reason="Never" />
+  <disable_collisions link1="a3_link3" link2="a3_link4" reason="Adjacent" />
+  <disable_collisions link1="a3_link3" link2="a3_link5" reason="Never" />
+  <disable_collisions link1="a3_link3" link2="a3_link6" reason="Never" />
+  <disable_collisions link1="a3_link4" link2="a3_link5" reason="Adjacent" />
+  <disable_collisions link1="a3_link4" link2="a3_link6" reason="Never" />
+  <disable_collisions link1="a3_link5" link2="a3_link6" reason="Adjacent" />
+  <disable_collisions link1="a3_link6" link2="a3_panda_hand" reason="Adjacent" />
+  <disable_collisions link1="a3_link5" link2="a3_panda_hand" reason="Never" />
+  <disable_collisions link1="a3_panda_hand" link2="a3_panda_leftfinger" reason="Adjacent" />
+  <disable_collisions link1="a3_panda_hand" link2="a3_panda_rightfinger" reason="Adjacent" />
+  <disable_collisions link1="a3_panda_leftfinger" link2="a3_panda_rightfinger" reason="Adjacent" />
+
+</robot>

@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<!-- Multi-robot URDF for 3x RS007L arms with Panda grippers.
+     Positions match the GM_Codebase assembly setup. -->
+<robot name="multi_rs007l" xmlns:xacro="http://ros.org/wiki/xacro">
+  <xacro:arg name="robot_name" default="rs007l-b001"/>
+  <xacro:arg name="robot_series" default="rs"/>
+
+  <xacro:include filename="$(find khi_description)/urdf/rs/khi_joint_link_no_world.xacro"/>
+
+  <!-- Single world link -->
+  <link name="world"/>
+
+  <!-- Arm 1: +Y side -->
+  <joint name="world_to_a1" type="fixed">
+    <parent link="world"/>
+    <child link="a1_base_link"/>
+    <origin xyz="0 0.7 0" rpy="0 0 -1.57"/>
+  </joint>
+  <xacro:khi_joint_link_no_world prefix="a1_" robot_series="$(arg robot_series)" robot_name="$(arg robot_name)"/>
+
+  <!-- Arm 2: -Y side -->
+  <joint name="world_to_a2" type="fixed">
+    <parent link="world"/>
+    <child link="a2_base_link"/>
+    <origin xyz="0 -0.7 0" rpy="0 0 -1.57"/>
+  </joint>
+  <xacro:khi_joint_link_no_world prefix="a2_" robot_series="$(arg robot_series)" robot_name="$(arg robot_name)"/>
+
+  <!-- Arm 3: -X side (elevated) -->
+  <joint name="world_to_a3" type="fixed">
+    <parent link="world"/>
+    <child link="a3_base_link"/>
+    <origin xyz="-0.45 0 0.1" rpy="0 0 -3.14"/>
+  </joint>
+  <xacro:khi_joint_link_no_world prefix="a3_" robot_series="$(arg robot_series)" robot_name="$(arg robot_name)"/>
+
+  <!-- ros2_control hardware interface for IsaacSim topic bridge -->
+  <xacro:include filename="$(find khi_description)/urdf/multi_rs007l_ros2_control.urdf.xacro"/>
+
+</robot>

@@ -1,0 +1,8 @@
+# request
+float64[] joint_values
+string group_name         # e.g. "manipulator"
+---
+# response
+bool success
+trajectory_msgs/JointTrajectory traj
+string message

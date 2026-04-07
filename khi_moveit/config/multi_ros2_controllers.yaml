@@ -1,0 +1,108 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+
+    a1_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    a1_gripper_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    a2_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    a2_gripper_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    a3_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    a3_gripper_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+a1_arm_controller:
+  ros__parameters:
+    joints:
+      - a1_joint1
+      - a1_joint2
+      - a1_joint3
+      - a1_joint4
+      - a1_joint5
+      - a1_joint6
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    open_loop_control: true
+    allow_integration_in_goal_trajectories: true
+
+a1_gripper_controller:
+  ros__parameters:
+    joints:
+      - a1_panda_finger_joint1
+      - a1_panda_finger_joint2
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    open_loop_control: true
+    allow_integration_in_goal_trajectories: true
+
+a2_arm_controller:
+  ros__parameters:
+    joints:
+      - a2_joint1
+      - a2_joint2
+      - a2_joint3
+      - a2_joint4
+      - a2_joint5
+      - a2_joint6
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    open_loop_control: true
+    allow_integration_in_goal_trajectories: true
+
+a2_gripper_controller:
+  ros__parameters:
+    joints:
+      - a2_panda_finger_joint1
+      - a2_panda_finger_joint2
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    open_loop_control: true
+    allow_integration_in_goal_trajectories: true
+
+a3_arm_controller:
+  ros__parameters:
+    joints:
+      - a3_joint1
+      - a3_joint2
+      - a3_joint3
+      - a3_joint4
+      - a3_joint5
+      - a3_joint6
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    open_loop_control: true
+    allow_integration_in_goal_trajectories: true
+
+a3_gripper_controller:
+  ros__parameters:
+    joints:
+      - a3_panda_finger_joint1
+      - a3_panda_finger_joint2
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
+    open_loop_control: true
+    allow_integration_in_goal_trajectories: true

@@ -1,0 +1,67 @@
+controller_names:
+  - a1_arm_controller
+  - a1_gripper_controller
+  - a2_arm_controller
+  - a2_gripper_controller
+  - a3_arm_controller
+  - a3_gripper_controller
+
+a1_arm_controller:
+  action_ns: follow_joint_trajectory
+  type: FollowJointTrajectory
+  default: true
+  joints:
+    - a1_joint1
+    - a1_joint2
+    - a1_joint3
+    - a1_joint4
+    - a1_joint5
+    - a1_joint6
+
+a1_gripper_controller:
+  action_ns: follow_joint_trajectory
+  type: FollowJointTrajectory
+  default: true
+  joints:
+    - a1_panda_finger_joint1
+    - a1_panda_finger_joint2
+
+a2_arm_controller:
+  action_ns: follow_joint_trajectory
+  type: FollowJointTrajectory
+  default: true
+  joints:
+    - a2_joint1
+    - a2_joint2
+    - a2_joint3
+    - a2_joint4
+    - a2_joint5
+    - a2_joint6
+
+a2_gripper_controller:
+  action_ns: follow_joint_trajectory
+  type: FollowJointTrajectory
+  default: true
+  joints:
+    - a2_panda_finger_joint1
+    - a2_panda_finger_joint2
+
+a3_arm_controller:
+  action_ns: follow_joint_trajectory
+  type: FollowJointTrajectory
+  default: true
+  joints:
+    - a3_joint1
+    - a3_joint2
+    - a3_joint3
+    - a3_joint4
+    - a3_joint5
+    - a3_joint6
+
+a3_gripper_controller:
+  action_ns: follow_joint_trajectory
+  type: FollowJointTrajectory
+  default: true
+  joints:
+    - a3_panda_finger_joint1
+    - a3_panda_finger_joint2
